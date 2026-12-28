@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Code changes",
+    "detail": "docs/DETAIL.md",
+    "description": "Click Changes in the Session header (or open it from the right-sidebar guide) to review this Session workspace's Git changes in the right sidebar. Compact file chips sit above a line-by-line diff, with inline word highlights, search, and folded unchanged context; widen the sidebar for a file rail beside the diff. Commit staged or all local changes, commit and push, or push the current branch. Messages follow the Conventional Commits vocabulary (feat, fix, docs, style, refactor, perf, test, build, ci, chore, revert): pick a type in the dialog or let the plugin detect one from the changed paths, and the message is generated offline from the real change set. Leaving the message blank at commit time generates one automatically with the selected type. Supports local Git workspaces, uses the installed Git binary and its configured credentials, and does not call a model when generating messages."
+  }
+}
